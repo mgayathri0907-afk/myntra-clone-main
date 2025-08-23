@@ -1,0 +1,8 @@
+{
+  "plugins": [
+    "expo-router"
+  ],
+  "android": {
+    "package": "com.m_gayathri.myntraclonemain"
+  }
+}

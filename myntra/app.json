@@ -1,0 +1,48 @@
+{
+  "expo": {
+    "name": "myntra",
+    "slug": "myntra",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/myntra-fav.jpg",
+    "scheme": "myapp",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/images/myntra.jpg",
+        "backgroundColor": "#ffffff"
+      },
+      "package": "com.m_gayathri.myntra"
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "static"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/images/myntra-fav.jpg",
+          "imageWidth": 200,
+          "resizeMode": "contain",
+          "backgroundColor": "#ffffff"
+        }
+      ],
+      "expo-secure-store",
+      "expo-font"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    },
+    "extra": {
+      "eas": {
+        "projectId": "f9b38ac7-9f10-4d68-8789-b6b79a4410f5"
+      }
+    }
+  }
+}
